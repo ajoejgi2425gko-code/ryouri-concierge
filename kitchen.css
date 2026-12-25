@@ -42,3 +42,6 @@ dialog button{width:100%;margin-top:12px}
 #prev{min-width:76px;flex:1}
 #next{min-width:0;flex:3}
 @media(max-width:360px){.card{padding:12px}.speech{padding:4px 7px}.choice{font-size:14px}}
+
+.pitch{padding:14px 16px;border-radius:16px;background:#eff7f1;color:#205040;font:14px/1.65 system-ui;margin:10px 0 14px}.pitch strong{font-size:18px}.pitch p{margin:5px 0 10px}.pitch b{display:block;border-left:3px solid #479576;padding-left:10px}#summary{overflow-wrap:anywhere;line-height:1.7;color:#275541;background:#eff7f1;padding:12px;border-radius:12px;margin:12px 0}#copy{width:100%}#result details,#options{border-top:1px solid #d7e4d9;margin:12px 0;padding:5px 0;font:14px/1.7 system-ui}summary{cursor:pointer;font-weight:bold;padding:10px 0;color:#255541}#result a:not(.linkbtn){color:#166352;text-decoration:underline}#reset{font-size:13px;background:none;color:#53615a;margin-top:12px}#result .actions{gap:6px}.card .section-no{display:none}#prompt{white-space:pre-wrap;overflow-wrap:anywhere} [hidden]{display:none!important}
+#preferences{grid-column:1/-1;font-size:14px}#preferences button{margin:4px;padding:8px;color:#23523d;background:#f1f6ef;border:1px solid #a8c2b3;border-radius:10px}
